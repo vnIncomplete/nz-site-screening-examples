@@ -1,0 +1,15 @@
+{
+  "label": "Site A",
+  "lat": -36.94,
+  "lon": 174.65,
+  "winter_date": "2027-06-21",
+  "summer_date": "2026-12-21",
+  "winter_hours": 5.25,
+  "summer_hours": 11.67,
+  "daily_hours": [{"date": "2027-09-23", "hours": 8.5}],
+  "coverage_collection_id": "<LINZ STAC collection ID>",
+  "coverage_collection_title": "<LINZ STAC collection title>",
+  "error": null,
+  "attribution": "LINZ Toitu Te Whenua, CC BY 4.0",
+  "disclaimer": "screening estimate only"
+}

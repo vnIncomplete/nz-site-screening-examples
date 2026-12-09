@@ -1,0 +1,19 @@
+{
+  "input_index": 0,
+  "label": "Titirangi",
+  "lat": -36.94,
+  "lon": 174.65,
+  "nztm_e": 1746931.477832997,
+  "nztm_n": 5910511.92241147,
+  "elevation_m": 120.5,
+  "slope_mean_deg": 12.4,
+  "slope_max_deg": 24.1,
+  "slope_p90_deg": 19.6,
+  "aspect_deg": 132.0,
+  "aspect_cardinal": "SE",
+  "relief_m": 9.3,
+  "dem_survey": "<LINZ DEM collection title>",
+  "dem_year": 2023,
+  "attribution": "Contains LINZ data, CC BY 4.0",
+  "error": null
+}
